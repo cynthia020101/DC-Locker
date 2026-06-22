@@ -1,6 +1,6 @@
 # DC Locker
 
-DC Locker provides smart parcel locker and smart storage locker solutions for apartments, universities, offices and commercial buildings.
+Smart Locker Manufacturing & Integrated Solutions by DC Locker
 
 ## Official Website
 
@@ -8,11 +8,9 @@ https://www.dclocker.com
 
 ## Solutions
 
-- Parcel Lockers
-- Apartment Lockers
-- Smart Storage Lockers
-- University Lockers
-- Employee Lockers
+- Smart Logistics 
+- Smart Storage
+- Medical Solutions
 
 ## About
 
